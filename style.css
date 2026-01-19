@@ -1,0 +1,83 @@
+body{
+    display: grid;
+    grid-template-columns: 200px auto;
+    grid-template-rows: 60px auto;
+    height: 700px;
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+
+    background-color: rgb(3, 9, 38);
+    color: rgb(255, 255, 255);
+}
+
+header{
+    grid-column: 1 / 3;
+    background-color: rgb(2, 6, 23);
+    padding: 15px;
+    height: 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+button{
+    padding: 6px 12px;
+    font-size: 14px;
+    cursor: pointer;
+
+    background-color: rgb(230, 230, 230);
+    color: rgb(0, 0, 0);
+    border: none;
+}
+
+nav{
+    background-color: rgb(30, 41, 59);
+    margin-top: 15px;
+    padding: 15px;
+}
+
+nav p{
+    margin: 10px 0;
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+}
+
+main{
+    padding: 15px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 15px;
+}
+
+section{
+    background-color: rgb(15, 23, 42);
+    padding: 20px;
+    text-align: center;
+    border-radius: 6px;
+    color: rgb(255, 255, 255);
+    font-size: 18px;
+}
+
+
+.light{
+    background-color: rgb(230, 230, 230);
+    color: rgb(0, 0, 0);
+}
+
+.light header{
+    background-color: rgb(200, 200, 200);
+}
+
+.light nav{
+    background-color: rgb(210, 210, 210);
+}
+
+.light section{
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+}
+
+.light nav p{
+    color: rgb(0, 0, 0);
+}

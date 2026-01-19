@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Admin Dashboard</h1>
+    <button id="modeBtn" onclick="toggleMode()">Light Mode</button>
+</header>
+
+<nav>
+    <p>Analytics</p>
+    <p>Users</p>
+    <p>Settings</p>
+</nav>
+
+<main>
+    <section>Analytics</section>
+    <section>Users</section>
+    <section>Settings</section>
+</main>
+
+<script>
+    function toggleMode() {
+        document.body.classList.toggle("light");
+
+        var btn = document.getElementById("modeBtn");
+
+        if (document.body.classList.contains("light")) {
+            btn.innerText = "Dark Mode";
+            btn.style.backgroundColor = "rgb(2, 6, 23)";
+            btn.style.color = "rgb(255, 255, 255)";
+        } else {
+            btn.innerText = "Light Mode";
+            btn.style.backgroundColor = "rgb(230, 230, 230)";
+            btn.style.color = "rgb(0, 0, 0)";
+        }
+    }
+</script>
+
+</body>
+</html>
